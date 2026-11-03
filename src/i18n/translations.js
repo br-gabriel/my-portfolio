@@ -55,8 +55,7 @@ export const translations = {
         </>
       ),
       resume: "Acessar Currículo",
-      resumeUrl:
-        "https://drive.google.com/file/d/1IeRSLgkIs3xAeBRXuYutlHaJB1aJ95hB/view?usp=sharing",
+      resumeUrl: "/Gabriel%20Feitosa%20-%20Curr%C3%ADculo.pdf",
     },
     projects: {
       label: "Portfólio",
@@ -150,8 +149,7 @@ export const translations = {
         </>
       ),
       resume: "View Resume",
-      resumeUrl:
-        "https://docs.google.com/document/d/1aIcJuORQyk-MO7Ir-ZOSz-zKQBATe08Azgs31kN83ao/edit?usp=sharing",
+      resumeUrl: "/Gabriel%20Feitosa%20-%20Resume%20(English).pdf",
     },
     projects: {
       label: "Portfolio",
