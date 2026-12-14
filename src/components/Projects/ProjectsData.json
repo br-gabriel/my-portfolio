@@ -1,76 +1,6 @@
 {
     "projectsCards": [
         {
-            "title": "Cripto Tracker App",
-            "description": {
-                "pt": "Aplicativo para acompanhar as principais informações de criptomoedas em tempo real, com gráficos interativos e busca avançada.",
-                "en": "An app to track key cryptocurrency information in real time, with interactive charts and advanced search."
-            },
-            "tags": {
-                "pt": [
-                    "React Native",
-                    "Styled Components",
-                    "React Navigation",
-                    "Chart Kit"
-                ],
-                "en": [
-                    "React Native",
-                    "Styled Components",
-                    "React Navigation",
-                    "Chart Kit"
-                ]
-            },
-            "image": {
-                "url": "/images/cripto.png",
-                "alt": {
-                    "pt": "Banner de apresentação do aplicativo, mostrando as três telas principais",
-                    "en": "Presentation banner of the app, showing its three main screens"
-                }
-            },
-            "links": {
-                "firstLink": "https://github.com/br-gabriel/cripto-app",
-                "secondLink": ""
-            },
-            "category": "estudos"
-        },
-        {
-            "title": "Habit App",
-            "description": {
-                "pt": "Site e aplicativo de acompanhamento de hábitos com backend integrado, permitindo criar e monitorar hábitos diários.",
-                "en": "A habit-tracking website and app with an integrated backend, allowing you to create and monitor daily habits."
-            },
-            "tags": {
-                "pt": [
-                    "React",
-                    "React Native",
-                    "Node",
-                    "Tailwind",
-                    "Prisma",
-                    "SQLite"
-                ],
-                "en": [
-                    "React",
-                    "React Native",
-                    "Node",
-                    "Tailwind",
-                    "Prisma",
-                    "SQLite"
-                ]
-            },
-            "image": {
-                "url": "/images/habits.png",
-                "alt": {
-                    "pt": "Banner de apresentação do site e do aplicativo de hábitos",
-                    "en": "Presentation banner of the habits website and app"
-                }
-            },
-            "links": {
-                "firstLink": "https://github.com/br-gabriel/NLW-Habit-Tracker",
-                "secondLink": ""
-            },
-            "category": "estudos"
-        },
-        {
             "title": "Pneufree.com",
             "description": {
                 "pt": "O maior e-commerce especializado em pneus e rodas do Brasil, com uma experiência de compra moderna, busca avançada de produtos e alta performance.",
@@ -203,6 +133,111 @@
             "category": "profissional"
         },
         {
+            "title": "Mastery",
+            "description": {
+                "pt": "App de hábitos para iOS e Android que mede as horas de prática em cada hábito, com cronômetro em segundo plano, e as transforma em uma jornada de maestria em seis faixas. Offline-first, com sincronização na nuvem e 5 idiomas.",
+                "en": "A habit app for iOS and Android that measures practice hours for each habit, with a background timer, and turns them into a six-level mastery journey. Offline-first, with cloud sync and 5 languages."
+            },
+            "tags": {
+                "pt": [
+                    "React Native",
+                    "Expo",
+                    "TypeScript",
+                    "SQLite",
+                    "Supabase"
+                ],
+                "en": [
+                    "React Native",
+                    "Expo",
+                    "TypeScript",
+                    "SQLite",
+                    "Supabase"
+                ]
+            },
+            "image": {
+                "url": "/images/mastery.png",
+                "alt": {
+                    "pt": "Quatro telas do app Mastery: hoje, jornada de maestria, sessão de foco e visão geral",
+                    "en": "Four screens of the Mastery app: today, mastery journey, focus session and overview"
+                }
+            },
+            "links": {
+                "firstLink": "https://github.com/br-gabriel/mastery-app",
+                "secondLink": ""
+            },
+            "category": "pessoais"
+        },
+        {
+            "title": "AnaliseImoveis",
+            "description": {
+                "pt": "Plataforma de inteligência para imóveis em leilão da Caixa: filtra por cidade, tipo, orçamento e deságio e mostra as oportunidades em um mapa interativo, com o desconto calculado para cada imóvel.",
+                "en": "An intelligence platform for Caixa real estate auctions: it filters by city, property type, budget and discount, and shows the opportunities on an interactive map with each property's discount calculated."
+            },
+            "tags": {
+                "pt": [
+                    "Next.js",
+                    "TypeScript",
+                    "Clean Architecture",
+                    "MapLibre",
+                    "Zod"
+                ],
+                "en": [
+                    "Next.js",
+                    "TypeScript",
+                    "Clean Architecture",
+                    "MapLibre",
+                    "Zod"
+                ]
+            },
+            "image": {
+                "url": "/images/analiseImoveis.png",
+                "alt": {
+                    "pt": "Mapa de São Paulo com apartamentos em leilão filtrados e o detalhe de um imóvel",
+                    "en": "Map of São Paulo with filtered auction apartments and the details of one property"
+                }
+            },
+            "links": {
+                "firstLink": "https://github.com/br-gabriel/analise-imoveis",
+                "secondLink": ""
+            },
+            "category": "pessoais"
+        },
+        {
+            "title": "Minhas Finanças",
+            "description": {
+                "pt": "Controle financeiro pessoal na nuvem com Open Finance: importa saldos, extratos e faturas dos bancos automaticamente e reúne gastos, cartões, metas e investimentos atrelados ao CDI em um painel mensal.",
+                "en": "A cloud personal finance manager with Open Finance: it automatically imports bank balances, statements and credit card bills, and brings spending, cards, goals and CDI-linked investments together in a monthly dashboard."
+            },
+            "tags": {
+                "pt": [
+                    "Next.js",
+                    "Supabase",
+                    "Open Finance",
+                    "TypeScript",
+                    "Tailwind"
+                ],
+                "en": [
+                    "Next.js",
+                    "Supabase",
+                    "Open Finance",
+                    "TypeScript",
+                    "Tailwind"
+                ]
+            },
+            "image": {
+                "url": "/images/minhasFinancas.png",
+                "alt": {
+                    "pt": "Painel principal do Minhas Finanças com os valores ocultos",
+                    "en": "Minhas Finanças main dashboard with values hidden"
+                }
+            },
+            "links": {
+                "firstLink": "https://github.com/br-gabriel/minhas-financas",
+                "secondLink": ""
+            },
+            "category": "pessoais"
+        },
+        {
             "title": "Fast Paste",
             "description": {
                 "pt": "Extensão para o Google Chrome que otimiza sua produtividade ao permitir salvar, organizar e colar trechos de texto e prompts frequentes com apenas um clique.",
@@ -230,7 +265,7 @@
                 }
             },
             "links": {
-                "firstLink": "",
+                "firstLink": "https://github.com/br-gabriel/fast-paste",
                 "secondLink": "https://chromewebstore.google.com/detail/fast-paste/ibbjdbkkblfkaiiplgpggochhogfkklk"
             },
             "category": "pessoais"
