@@ -65,7 +65,6 @@ export const translations = {
       categories: {
         profissional: "Profissional",
         pessoais: "Proj. Pessoais",
-        estudos: "Estudos",
       },
       empty: "Nenhum projeto cadastrado nesta categoria no momento.",
       code: "Código",
@@ -159,7 +158,6 @@ export const translations = {
       categories: {
         profissional: "Professional",
         pessoais: "Personal",
-        estudos: "Studies",
       },
       empty: "No projects in this category at the moment.",
       code: "Code",

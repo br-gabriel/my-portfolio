@@ -9,7 +9,7 @@ export default function Projects() {
   const [selectedCategory, setSelectedCategory] = useState("profissional")
   const { t, language } = useLanguage()
 
-  const categories = ["profissional", "pessoais", "estudos"].map((id) => ({
+  const categories = ["profissional", "pessoais"].map((id) => ({
     id,
     label: t.projects.categories[id],
   }))
